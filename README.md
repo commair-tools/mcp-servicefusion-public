@@ -136,4 +136,6 @@ Confirmed by Service Fusion support:
 
 ## License
 
-MIT — see [LICENSE](./LICENSE)
+Business Source License 1.1 — see [LICENSE](./LICENSE)
+
+**TL;DR:** Free to use, modify, and redistribute (including internally at HVAC businesses to manage your own operations). You may **not** resell it or offer it as a paid hosted service to third parties. On April 10, 2036 it automatically converts to the Apache License 2.0 (fully permissive).
