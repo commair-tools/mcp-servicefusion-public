@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/commair-tools-mcp-servicefusion-public-badge.png)](https://mseep.ai/app/commair-tools-mcp-servicefusion-public)
+
 # mcp-servicefusion
 
 A [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server exposing the [Service Fusion](https://www.servicefusion.com) REST API to AI agents. Enables AI-assisted field service management: job lookup, customer management, dispatch, invoicing, equipment tracking, and more.
